@@ -90,6 +90,70 @@
 		Therefore, it similarly follows that $(-g(x))'=0,$ so $0\leq f'(x)\leq 0,$ hence $f'(x)=0.$
 	\end{proof}
 	
+	\item \begin{proof}
+		Suppose that $f$ and $g$ are both differentiable at $c.$ Then by Theorem 4.2.4 we have $\lim_{x\to c}f(x)=f(c)=g(c)=\lim_{x\to c}g(x)$ since we assumed $f(c)=g(c).$ Thus we have 
+		\begin{align*}
+			f'(c)=&\lim_{x\to c}\frac{f(x)-f(c)}{x-c}\\
+			=&\frac{\lim_{x\to c}(f(x)-f(c))}{\lim_{x\to c}(x-c)}\\
+			=&\frac{\lim_{x\to c}(f(x))-f(c)}{\lim_{x\to c}(x-c)}\\
+			=&\frac{\lim_{x\to c}(g(x))-g(c)}{\lim_{x\to c}(x-c)}\\
+			=&\frac{\lim_{x\to c}(g(x)-g(c))}{\lim_{x\to c}(x-c)}
+			=g'(c).
+		\end{align*}
+		Therefore, we have $f'(c)=g'(c).$
+	\end{proof}
+	
+	\newpage
+	
+	\item \begin{proof}
+		$(\implies)$ Suppose that $f$ is differentiable at $c.$ Let $D=f'(c).$ Then by the definition of derivative we have $$f'(c)=\lim_{x\to c}\frac{f(x)-f(c)}{x-c},$$
+		hence it follows that 
+		\begin{align*}
+			0=&\lim_{x\to c}\frac{f(x)-f(c)}{x-c}-f'(c)\\
+			=&\lim_{x\to c}\frac{f(x)-f(c)-f'(c)(x-c)}{x-c}=\lim_{x\to c}\frac{f(x)-f(c)-D(x-c)}{x-c}.
+		\end{align*}
+		$(\impliedby)$ Suppose that there is some $D\in\R$ such that 
+		$$\lim_{x\to c}\frac{f(x)-f(c)-D(x-c)}{x-c}=0.$$
+		Then it follows that
+		\begin{align*}
+			0=&\lim_{x\to c}\frac{f(x)-f(c)-D(x-c)}{x-c}\\
+			=&\lim_{x\to c}\frac{f(x)-f(c)}{x-c}-D
+		\end{align*}
+		Hence it follows that $f'(c)=\lim_{x\to c}\frac{f(x)-f(c)}{x-c}=D.$ Therefore, it shows that $f$ is differentiable at $c.$
+	\end{proof}
+	\item 
+	\begin{enumerate}[(1)]
+		\item \begin{proof}
+			Suppose that $f$ is differentiable at $c.$ Then by Lemma 4.2.2 we have 
+			\begin{align*}
+				f'(c)=&\lim_{h\to 0}\frac{f(c+h)-f(c)}{h}\\
+				=&\frac{\lim_{h\to 0}(f(c+h)-f(c))}{\lim_{h\to 0}h}\\
+				=&\frac{\lim_{h\to 0}(f(c+h))-\lim_{h\to 0}f(c)}{\lim_{h\to 0}h+\lim_{h\to 0}h}\\
+				=&\frac{\lim_{h\to 0}f(c+h)-\lim_{h\to 0}f(c-h)}{\lim_{h\to 0}h+\lim_{h\to 0}h}\\
+				=&\frac{\lim_{h\to 0}(f(c+h)-f(c-h))}{\lim_{h\to 0}2h}.
+			\end{align*}
+			Then $f$ is symmetrically differentiable at $c.$ Therefore, this follows conversely too.
+		\end{proof}
+		
+		\item Consider the absolute function $f(x)=|x|.$ Then we have
+		\begin{align*}
+			0=&|0|=f(0)\\
+			=&\frac{\lim_{h\to 0}(f(c+h)-f(c-h))}{\lim_{h\to 0}2h}\\
+			=&\frac{\lim_{h\to 0}(|c+h|-|c-h|)}{\lim_{h\to 0}2h}\\
+			=&\frac{|c|-|c|}{\lim_{h\to 0}2h}=0.
+		\end{align*}
+		This contradicts since $|x|$ isn't differentiable.
+	\end{enumerate}
+	\item \begin{proof}
+		$(\implies)$ Suppose that $f$ is differentiable at $c$. Then we 
+	\begin{align*}
+		f'(c)=&\lim_{x\to c}\frac{f(x)-f(c)}{x-c}.
+	\end{align*}
+	Thus since $c\in (a,b)$, we have $c\in(a,c]\cup [c,b),$ so $c\in (a,c]$ or $c\in [c,b).$ Thus we have two cases.
+	\begin{description}
+		\item[Case 1.]  $c\in (a,c]$
+	\end{description}
+	\end{proof}
 	\item 
 \end{enumerate}
 
