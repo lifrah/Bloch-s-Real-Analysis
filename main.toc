@@ -2,6 +2,15 @@
 \contentsline {section}{\numberline {1.1}Introduction}{1}{}%
 \contentsline {section}{\numberline {1.2}Axioms for the Natural Numbers}{1}{}%
 \contentsline {chapter}{\numberline {2}The Second Chapter}{7}{}%
-\contentsline {chapter}{\numberline {3}Differentiation}{9}{}%
+\contentsline {chapter}{\numberline {3}Limits \& Continunity}{9}{}%
 \contentsline {section}{\numberline {3.1}Introduction}{9}{}%
-\contentsline {section}{\numberline {3.2}The Derivative}{9}{}%
+\contentsline {section}{\numberline {3.2}Limits of Functions}{9}{}%
+\contentsline {section}{\numberline {3.3}Continunity}{9}{}%
+\contentsline {section}{\numberline {3.4}Uniform Continunity}{9}{}%
+\contentsline {section}{\numberline {3.5}Two Important Theorems}{9}{}%
+\contentsline {chapter}{\numberline {4}Differentiation}{11}{}%
+\contentsline {section}{\numberline {4.1}Introduction}{11}{}%
+\contentsline {section}{\numberline {4.2}The Derivative}{11}{}%
+\contentsline {section}{\numberline {4.3}Computing Derivatives}{14}{}%
+\contentsline {section}{\numberline {4.4}The Mean Value Theorem}{14}{}%
+\contentsline {section}{\numberline {4.5}Increasing \& Decreasing Functions I:\\ Local \& Global Extrema}{14}{}%

@@ -43,5 +43,56 @@
 		\end{align*}
 	\end{enumerate}
 	
-	\item Let $f:\R\to\R$ by 
+	\newpage
+	
+	\item Let $f:\R\to\R$ by \begin{align}
+		f(x) = \begin{cases}
+			x^3 \text{ if }x\in\Q\\
+			x^2 \text{ if }x\in\R\setminus\Q.
+		\end{cases}
+	\end{align}
+	Then by the definition by a derivative we have 
+	\begin{align*}
+		f'(0)=\lim_{x\to 0}\frac{f(x)-f(0)}{x}=\lim_{x\to 0}\frac{f(x)}{x}.
+	\end{align*}
+	Then if $x\in\Q$ then we have $f'(0)=\lim_{x\to 0}\frac{x^3}{x}=\lim_{x\to 0}x^2=0^2=0.$ Otherwise we have $f'(0)=\lim_{x\to 0}\frac{x^2}{x}=\lim_{x\to 0}x=0.$ Therefore, for all $x\in\R$ we have $f'(0)=0$ to exist.
+	
+	\item 
+	\begin{enumerate}[(1)]
+		\item \begin{proof}
+			Suppose that $f$ is differentiable at $c.$ Then since $c\in I,$ by Lemma 2.3.7(2) there exists some $0<\delta$ where $(c-\delta,c+\delta)\subseteq I.$ Thus since $c$ is an interior of $I, c\in (c-\delta,c+\delta).$ Hence using exercise 3.2.5 it follows that $\lim_{x\to c}f|_J(x)$ where $J=(c-\delta,c+\delta).$ Then it folloes that
+			\begin{align*}
+				f'(c)=&\lim_{x\to c}\frac{f(x)-f(c)}{c-x}\\
+				=&\frac{\lim_{x\to c}(f(x)-f(c))}{\lim_{x\to c}(x-c)}\\
+				=&\frac{(\lim_{x\to c}f(x))-f(c)}{\lim_{x\to c}(x-c)}\\
+				=&\frac{(\lim_{x\to c}f|_J(x))-f|_J(c)}{\lim_{x\to c}(x-c)}\\
+				=&\frac{\lim_{x\to c}(f|_J(x)-f|_J(c))}{\lim_{x\to c}(x-c)}\\
+				=&\lim_{x\to c}\frac{f|_J(x)-f|_J(c)}{x-c}=f|_J'(c).
+			\end{align*}
+			Therefore, this similarly follows conversely.
+		\end{proof}
+		
+		\newpage
+		
+		\item %TODO: Need to solve this section.
+	\end{enumerate}
+	
+	\item \begin{proof}
+		Consider $|f(x)|\leq (x-c)^2$ for all $x\in I.$ Then it follows that
+		$$-(x-c)^2\leq f(x)\leq (x-c)^2.$$
+		Next assume that $g(x)=(x-c)^2.$ Then $-g(x)\leq f(x)\leq g(x).$
+		Thus it follows that 
+		\begin{align*}
+			g'(c)=&\lim_{x\to c}\frac{g(x)-g(c)}{x-c}\\
+			=&\lim_{x\to c}\frac{(x-c)^2-0^2}{x-c}\\
+			=&\lim_{x\to c}\frac{(x-c)^2}{x-c}=\lim_{x\to c}(x-c)=0.
+		\end{align*}
+		Therefore, it similarly follows that $(-g(x))'=0,$ so $0\leq f'(x)\leq 0,$ hence $f'(x)=0.$
+	\end{proof}
+	
+	\item 
 \end{enumerate}
+
+\section{Computing Derivatives}
+\section{The Mean Value Theorem}
+\section{Increasing \& Decreasing Functions I:\\ Local \& Global Extrema}
