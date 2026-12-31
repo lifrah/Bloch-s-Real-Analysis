@@ -1,0 +1,203 @@
+\chapter{The Natural Numbers}
+\section{Introduction}
+\section{Axioms for the Natural Numbers}
+\begin{enumerate}
+	\item Fill in the missing details of the proof of Theorem 1.2.6.
+	\begin{proof}
+		We prove for uniqueness. Consider the two binary relations $\cdot$ and $\odot$ on $\N.$ Let 
+		$$G=\{x\in\N\mid n\cdot x = n\odot x\text{ for every }n\in\N\}.$$
+		Since $G\subseteq\N,$ using Theorem 1.2.6 (a) we have $n\cdot 1=n=n\odot 1$ for every $n\in\N,$ so $1\in G.$
+		Inductively, suppose that $q\in G.$ Then we have $g\in\N$ where $q\cdot n=q\odot n$ holds for every $n\in\N.$ 
+		Thus using Theorem 1.2.6(b) we have $n\cdot s(q)=(n\cdot q)+n.$ Hence by our inductive hypothesis we have
+		$(n\cdot q)+n=(n\odot q)+n=n\odot s(q).$ Thus we have $n\cdot s(q)=n\odot s(q).$ Therefore by the Peano Axiom $G=\N.$
+	\end{proof}
+	
+	\item Prove Theorem 1.2.7 (2) (3) (4) (7) (8) (9) (10) (11) (13).
+	\begin{enumerate}[(1)]
+		\item[(2)] We prove $(a+b)+c=a+(b+c)$ holds.
+		\begin{proof}
+			Let $$G=\{x\in\N\mid (a+b)+x= a+(b+x)\text{ for all }a,b\in\N\}.$$ Then from Theorem 1.2.5 we have $a+(b+1)=a+s(b)=s(a+b)=(a+b)+1$ for all $a,b\in\N,$
+			so $1\in G.$ Inductively, suppose that $q\in G.$ Then we have $(a+b)+q=a+(b+q).$ Thus from our inductive hypothesis we have 
+			$(a+b)+s(q)=s((a+b)+q)=s(a+(b+q))=a+s(b+q)=a+(b+s(q)).$ Hence we have $s(q)\in G,$ so $G=\N.$
+		\end{proof}
+		
+		\item[(3)] We prove $1+a=s(a)=a+1.$
+		\begin{proof}
+			Let $$G=\{x\in\N\mid 1+x=s(x)=x+1\}.$$ Then immediately we have $1+1=s(1)=1+1,$ so $1\in G.$ Inductively, suppose that $q\in G.$
+			Then we have $q\in\N$ where $1+q=s(q)=q+1.$ Thus by Theorem 1.2.5 we have $1+s(q)=s(1+q)=s(s(q))=s(q+1)=s(q)+1.$ Hence we have 
+			$s(q)\in\N,$ so $G=\N.$
+		\end{proof}
+		
+		\item[(4)] We prove $a+b = b+a.$
+		\begin{proof}
+			Let $$G=\{x\in\N\mid a+x=x+a\text{ for all }x\in\N\}.$$ Then by $(3)$ we have $a+1=1+a$ for all $a\in\N,$ so $1\in G.$ Inductively, suppose that $q\in G.$
+			Then we have $q\in\N$ where $a+q=q+a.$ Thus using Theorem 1.2.5 we have $a+s(q)=s(a+q)=s(q+a)=s(q)+a.$ Hence we have $s(q)\in\N,$ so $G=\N.$
+		\end{proof}
+		
+		\item[(7)] We prove $a\cdot 1=a=1\cdot a.$
+		\begin{proof}
+			Let $$G=\{x\in\N\mid x\cdot 1=x=1\cdot x\}.$$ Then we have $1=1\cdot 1=1,$ so $1\in G.$ Inductively, suppose that $q\in G.$ Then we have 
+			$q\in\N$ where $q\cdot 1=q=1\cdot q.$ Thus by Theorem 1.2.5 (a) and (b) we have $s(q)\cdot 1=s(q)=q+1=(1\cdot q)+1=1\cdot s(q).$ 
+			Hence we have $s(q)\in G,$ so $G=\N.$
+		\end{proof}
+		
+		\item[(8)] $(a+b)c = ac+bc.$
+		\begin{proof}
+			Let $$G=\{x\in\N\mid (a+b)x = ax+bx\text{ for all }a,b\in\N\}.$$ Then by (7) we have $(a+b)\cdot 1=a+b=a\cdot 1+b\cdot 1,$ so $1\in G.$
+			Inductively, suppose that $q\in G.$ Then we have $(a+b)q=aq+bq$ for all $a,b\in\N.$ Thus by Theorem 1.2.6 we have
+			\begin{align*}
+				(a+b)s(q)
+				&=((a+b)q)+(a+b)\\
+				&=(aq+bq)+(a+b)\\
+				&=(aq+bq)+(b+a)\quad\text{ by (4)}\\
+				&=aq+(bq+b)+a\\
+				&=aq+b\cdot s(q)+a\quad\text{ by (2)}\\
+				&=(aq+a)+b\cdot s(q)=a\cdot s(q)+b\cdot s(q).
+			\end{align*}
+			Hence we have $s(q)\in G,$ so $G=\N.$
+		\end{proof}
+		
+		\item[(9)] $ab=ba.$
+		\begin{proof}
+			Let 
+			$$H=\{a\in\N\mid ab=ba\text{ for all }b\in\N\}.$$
+			Note that $H\subseteq\N.$ Suppose that $b\in\N.$ Then by Theorem 1.2.7(7) we have $b\cdot 1=b=1\cdot b,$ so $1\in H.$
+			Now suppose that $a'\in H.$ Then we have $a'b=ba$ for all $b\in\N.$ Thus we have
+			\begin{align*}
+				b\cdot s(a')&=ba'+b\quad\text{by Theorem 1.2.6(b)}\\
+				&=a'b+b\quad\quad\text{by our hypothesis}\\
+				&=a'b+b\cdot 1\quad\text{by Theorem 1.2.7(7)}\\
+				&=(a'+1)\cdot b\quad\text{by Theorem 1.2.7(8)}\\
+				&=s(a')\cdot b\quad\text{by Theorem 1.2.7(3).}
+			\end{align*}
+			Therefore it follows $s(a')\in H,$ so we have $H=\N.$
+		\end{proof}
+		
+		\item[(10)] $c(a+b)=ca+cb.$
+		\begin{proof}
+			We have the following equalities.
+			\begin{align*}
+				c(a+b)&=(a+b)c\quad\text{ by Theorem 1.2.7(9)}\\
+				&=ac+bc\quad\text{ by Theorem 1.2.7(8)}\\
+				&=ca+cb\quad\text{ by Theorem 1.2.7(9).}
+			\end{align*}
+		\end{proof}
+		
+		\newpage
+		
+		\item[(11)] $a(bc)=(ab)c.$
+		\begin{proof}
+			Let $$G=\{c\in\N\mid a(bc)=(ab)c \text{ for all }a,b\in\N\}.$$
+			Note that $G\subseteq\N$. Suppose that $a,b\in\N$ are arbitrary elements. Then $a(b\cdot 1)=ab=(a\cdot 1)b,$ so $1\in G.$ Suppose that $c'\in G.$ Then we have $a(bc')=(ab)c'$ for all $a,b\in\N.$ Thus we have 
+			\begin{align*}
+				a(b\cdot s(c'))&=a(bc'+b)\quad\text{by Theorem 1.2.6(b)}\\
+				&=a(bc')+ab\quad\text{ by Theorem 1.2.7(8)}\\
+				&=(ab)c'+ab\quad\text{ by our hypothesis}\\
+				&=(ab)c'+(ab)\cdot 1\quad\text{ by Theorem 1.2.7(7)}\\
+				&=(ab)(c'+1)\quad\text{ by Theorem 1.2.7(8)}\\
+				&=(ab)\cdot s(c')\quad\text{ by Theorem 1.2.7(3)}
+			\end{align*}
+		\end{proof}
+		
+		\item[(13)] $ab=1$ if and only if $a=1=b.$
+		\begin{proof}
+			($\implies$) Suppose that $ab=1.$ By contradiction suppose that $a\neq 1$ or $b\neq 1.$
+			Then we consider two cases.
+			\begin{description}
+				\item[Case 1.] $a\neq 1.$ Then by Lemma 1.2.3 we choose a unique $b\in\N$ such that $a=s(b).$ Thus we have $1=ab=s(b)\cdot b=b+b\cdot b,$ but by Theorem 1.2.7(5) we have $b+b\cdot b\neq 1$ which contradicts, so $a=1=b.$
+				\item[Case 2.] $b\neq 1.$ Then similar to our first case we this contradicts, so $a=1=b.$
+			\end{description}
+			Hence our two cases show that $a=1=b.$\\
+			($\impliedby$) Assume that $a=1=b.$ Then immediately we have 
+			$$ab=1\cdot 1=1,$$ 
+			so $ab=1.$
+		\end{proof}
+	\end{enumerate}
+	
+	\item Let $a,b\in\N$. Suppose that $a<b$. Prove that there is a unique $p\in\N$ 
+	such that $a+p=b$.
+	\begin{proof}
+		(Uniqueness) Assume that $p,q\in\N$ such that $a+p=b$ and $a+q=b$. Then we have
+		$a+p=a+q$, so by Cancellation Law of Addition we have $p=q$, so $p\in\N$ is unique.
+		(Existence) Since $a<b$, by Definition 1.2.8 we choose some $p\in\N$ such that $a+p=b$.
+		Therefore $p\in\N$ is unique satisfying $a+p=b$.
+	\end{proof}
+	
+	\item Prove Theorem 1.2.9 (1) (3) (4) (5) (11).
+	\begin{enumerate}[(1)]
+		\item $a\leq a, a\not <a,$ and $a<a+1.$
+		\begin{proof}
+			Since $a=a$, $a\leq a$. By contradiction suppose that $a<a$.
+			Then we have $a=a+p$ for some $p\in\N$. However, by Theorem 1.2.7(6) 
+			$a\not = a+p$, so it follows that $a\not < a$.
+		\end{proof}
+		
+		\item[(3)] If $a<b$ and $b<c$, then $a<c$; if $a\leq b$ and $b<c$, then $a<c$; if $a<b$ 
+		and $b\leq c$, then $a<c$; if $a\leq b$ and $b\leq c$, then $a\leq c$.
+		\begin{proof} Let $a,b,c\in\N$ be arbitrary.
+			\begin{enumerate}[(i)]
+				\item ($a<b$ and $b<c$, implies $a<c$) Assume that $a<b$ and $b<c$. 
+				Then by Definition 1.2.8 we have $a+p=b$ and $b+q=c$ for some $p,q\in\N$.
+				Thus it follows that $c=b+q=(a+p)+q=a+(p+q)$, so it follows that $a<c$.
+				
+				\item ($a\leq b$ and $b<c$, implies $a<c$) Assume that $a\leq b$ and $b<c$.
+				Then if $a<b$ then by (i) we have $a<c$. Otherwise if $a=b$ then since $b<c$, $a<c$.
+				
+				\item ($a<b$ and $b\leq c$, implies $a<c$) Assume that $a<b$ and $b\leq c$.
+				Then if $b<c$ by (i) we have $a<c$. Otherwise if $b=c$ then since $a<b$, $a<c$.
+				
+				\item ($a\leq b$ and $b\leq c$, implies $a\leq c$) By (i), (ii), (iii) we have $a<c$,
+				so it follows that $a\leq c$. If $a=b$ and $b=c$ then $a=c$, so $a\leq c$.
+			\end{enumerate}
+		\end{proof}
+		
+		\item[(5)] $a<b \iff ac<bc$.
+		\begin{proof}
+			($\implies$) Suppose that $a<b$. Then by Definition 1.2.8 we have $a+p=b$ for some $p\in\N$.
+			Then we have
+			\begin{align*}
+				bc =& (a+p)c\\
+				=& ac+pc\quad\text{ (Distributive Law)}.
+			\end{align*}
+			Hence it follows that $ac<bc$. ($\impliedby$) Suppose that $ac<bc$. By contradiction consider $a\not < b$.
+			Then we have $a\geq b$. If $a=b$ then $bc<bc$, which is false. Next if $a>b$ Then by our assumption earlier
+			$ac>bc$, which also contradicts since we assumed $ac<bc$. Therefore our two cases contradicts so has to be $a<c$. 
+		\end{proof}
+		
+		\newpage
+		
+		\item[(11)] $a<b \iff a+1\leq b$. 
+		\begin{proof}
+			($\implies$) Assume that $a<b$. By contradiction consider the fact
+			that $a+1\not\leq b$. Then we have $a+1>b$.Then we have $a+1=b+p$ for 
+			some $p\in\N$. Hence since $a<b$, $b=a+q$ for some $q\in\N$. 
+			Therefore $a+1=b+p=(a+q)+p=a+(q+p)$, so by Definition 1.2.8 $a+1<a$,
+			which contradicts. Thus $a+1\leq b$. ($\impliedby$) Suppose its converse.
+			Then it follows that if $a+1<b$ then 
+			\begin{align*}
+				b =& (a+1)+p\\
+				=& a+(1+p) \text{ for some } p\in\N. 
+			\end{align*}
+			Hence we have $a<b$.
+		\end{proof}
+	\end{enumerate}
+	
+	\item Let $a,b\in\N$. Prove that if $a+a=b+b$, then $a=b.$
+	\begin{proof}
+		Assume that $a+a=b+b$. By contradiction consider $a\neq b$.
+		Then we have two cases $a<b$ or $a>b$.
+		\begin{description}
+			\item[Case 1.] $a<b$. Then we have $b=a+p$ for some $p\in\N$.
+			Then we have 
+			\begin{align*}
+				a+a =& b+b\\
+				=& (a+p)+(a+p)\\
+				=& (a+a)+(p+p).
+			\end{align*}
+			Hence it follows that $a+a<a+a$, which contradicts due to Exercise 1.2.4(1).
+			
+			\item[Case 2.] $a>b$. Then similar to Case 1 we get $b+b>b+b$, which also contradicts.
+		\end{description}
+		Therefore from these two cases $a\neq b$ is false, so it has to be $a=b$.
+	\end{proof}
+\end{enumerate}

@@ -1,0 +1,47 @@
+\chapter{Differentiation}
+\section{Introduction}
+\section{The Derivative}
+\begin{enumerate}
+	\item We verify (1) - (4)
+	\begin{enumerate}[(1)]
+		\item Let $f:\R\to\R$ by $f(x)=3x-8$ for all $x\in\R.$
+		Then using Lemma 4.2.2 it follows that the derivative of $f$ at $c$ is
+		\begin{align*}
+			f'(c)=&\lim_{h\to 0}\frac{f(c+h)-f(c)}{h}\\
+			=&\lim_{h\to 0}\frac{3(c+h)-8-(3c-8)}{h}\\
+			=&\lim_{h\to 0}\frac{3c+3h-8-3c+8}{h}\\
+			=&\lim_{h\to 0}\frac{3h}{h}=3.
+		\end{align*}
+		
+		\item Let $g:\R\to\R$ by $g(x)=x^3$ for all $x\in\R.$ Then by Lemme 4.2.2 it follows that the derivative of $g$ at $c$ is
+		\begin{align*}
+			g'(c)=&\lim_{h\to 0}\frac{g(c+h)-g(c)}{h}\\
+			=&\lim_{h\to 0}\frac{(c+h)^3-c^3}{h}\\
+			=&\lim_{h\to 0}\frac{c^3+3c^2h+3ch^2+h^3-c^3}{h}\\
+			=&\lim_{h\to 0}\frac{(3c^2+3ch+h^2)h}{h}\\
+			=&\lim_{h\to 0} 3c^2+3ch+h^2=3c^2.
+		\end{align*}
+		
+		\item Let $h:(0,\infty)\to\R$ by $h(x)=\frac{1}{x}$ for all $x\in (0,\infty).$
+		Then we have 
+		\begin{align*}
+			h'(c)=&\lim_{s\to 0}\frac{h(c+s)}{s}\\
+			=&\lim_{s\to 0}\frac{1/(c+s)-1/c}{s}\\
+			=&\lim_{s\to 0}\frac{\frac{c-(c+s)}{c(c+s)}}{s}\\
+			=&\lim_{s\to 0}\frac{-s}{sc(c+s)}\\
+			=&\lim_{s\to 0}\frac{-1}{c^2+cs}=\frac{-1}{c^2}=-c^{-2}.
+		\end{align*}
+		
+		\item Let $k:(0,\inf)\to\R$ by $k(x)=\sqrt{x}$ for all $x\in(0,\infty).$
+		Then we have 
+		\begin{align*}
+			k'(c)=&\lim_{h\to 0}\frac{k(c+h)-k(c)}{h}\\
+			=&\lim_{h\to 0}\frac{\sqrt{c+h}-\sqrt{c}}{h}\\
+			=&\lim_{h\to 0}\frac{c+h-c}{h(\sqrt{c+h}+\sqrt{c})}\\
+			=&\lim_{h\to 0}\frac{h}{h(\sqrt{c+h}+\sqrt{c})}\\
+			=&\lim_{h\to 0}\frac{1}{\sqrt{c+h}+\sqrt{c}}=\frac{1}{2\sqrt{c}}=\frac{1}{2}c^{-\frac{1}{2}}.
+		\end{align*}
+	\end{enumerate}
+	
+	\item Let $f:\R\to\R$ by 
+\end{enumerate}
